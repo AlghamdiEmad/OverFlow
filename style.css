@@ -268,7 +268,74 @@ header nav a:hover{
     padding-top: 12px;
     border-top: 1px solid var(--Light-background);
 }
-
+.TheRectangle{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.TheRectangle .Rectangle{
+    width: 90%;
+    min-height: 90%;
+    border-radius: 16px;
+    box-shadow: 0 0 30px var(--Light-HOVER);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background-color: var(--Light-background);
+    background-image: linear-gradient(to right, var(--background) 1px, transparent 1px), linear-gradient(to bottom, var(--background) 1px, transparent 1px);
+    background-size: 8px 8px;
+}
+.TheRectangle .Rectangle form{
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.TheRectangle .Rectangle form h1{
+    text-align: center;
+    letter-spacing: 1px;
+}
+.TheRectangle .Rectangle form .form-locked{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    opacity: 0.9;
+    filter: blur(3px);
+    pointer-events: none;
+    user-select: none;
+}
+.TheRectangle .Rectangle form .form-locked input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid var(--Buttons);
+    background-color: var(--background);
+    color: var(--Font-Color);
+}
+.TheRectangle .Rectangle form .form-locked button{
+    padding: 12px;
+    border-radius: 30px;
+    border: 2px solid var(--background);
+    background-color: var(--Buttons);
+    color: var(--Font-Color);
+    cursor: pointer;
+}
+.TheRectangle .Rectangle form .dev-notice{
+    margin-top: 16px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    opacity: 0.95;
+}
+.TheRectangle .Rectangle form .dev-notice a{
+    color: var(--HOVER);
+    text-decoration: underline;
+}
 /* ====== التابلت والشاشات المتوسطة ====== */
 @media (max-width: 900px) {
     .main{
@@ -282,6 +349,11 @@ header nav a:hover{
     }
     .footer{
         padding: 20px 25px;
+    }
+    .TheRectangle .Rectangle{
+        width: 94%;
+        min-height: 85dvh;
+        padding: 20px;
     }
 }
 
@@ -341,6 +413,22 @@ header nav a:hover{
         justify-content: center;
         flex-wrap: wrap;
     }
+    .TheRectangle{
+        height: auto;
+        min-height: 100dvh;
+        padding: 16px 0;
+    }
+    .TheRectangle .Rectangle{
+        width: 94%;
+        min-height: auto;
+        padding: 20px 14px;
+    }
+    .TheRectangle .Rectangle form h1{
+        font-size: 26px;
+    }
+    .TheRectangle .Rectangle form .dev-notice{
+        font-size: 14px;
+    }
 }
 
 /* ====== الجوالات الصغيرة ====== */
@@ -362,6 +450,9 @@ header nav a:hover{
     .main .home{
         padding-top: 90px;
     }
+    .TheRectangle .Rectangle form .form-locked{
+        gap: 8px;
+    }
 }
 
 /* ====== الشاشات الصغيرة جداً ====== */
@@ -381,5 +472,15 @@ header nav a:hover{
     }
     .main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook{
         flex: 0 0 230px;
+    }
+    .TheRectangle .Rectangle{
+        width: 96%;
+        padding: 14px 10px;
+    }
+    .TheRectangle .Rectangle form h1{
+        font-size: 22px;
+    }
+    .TheRectangle .Rectangle form .dev-notice{
+        font-size: 13px;
     }
 }
