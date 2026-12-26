@@ -1,0 +1,190 @@
+@font-face {
+  font-family: 'font-family';
+  src: url('font-family.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+:root{
+    --Font-Color: whitesmoke;
+    --background: #252525;
+    --Light-background: #434343;
+    --HOVER: #c70000;
+    --Light-HOVER: #db0000d4;
+    --Buttons: #9c0000;
+    --Font-Family: 'font-family';
+}
+::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+}
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--HOVER);
+    border-radius: 999px;
+}
+::selection{
+    color: var(--Light-background);
+    background-color: var(--Font-Color);
+}
+*{
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    color: var(--Font-Color);
+    font-family: var(--Font-Family);
+    
+}
+body{
+    background-color: var(--background);
+    background-image: linear-gradient(to right, var(--Light-background) 1px, transparent 1px), linear-gradient(to bottom, var(--Light-background) 1px, transparent 1px);
+    background-size: 16px 16px;
+}
+.special{
+    color: var(--HOVER);
+}
+.title{
+    text-align: center;
+    padding: 30px;
+    letter-spacing: 1px;
+    word-spacing: .30em;
+}
+header{
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 0 10px;
+    background-color: var(--background);
+    position: fixed;
+    z-index: 99;
+}
+header h1{
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+header nav a{
+    text-decoration: none;
+    font-weight: 600;
+    padding: 2px 7px;
+    margin: 0 5px;
+    transition: .2s ease;
+}
+header nav a:hover{
+    color: var(--HOVER);
+    text-decoration: underline;
+}
+.main{
+    padding: 50px;
+}
+.main .home{
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main .home .HomeText{
+    width: 70%;
+    letter-spacing: 1px;
+}
+.main .home .HomeText h1{
+    font-size: 40px;
+    word-spacing: .35em;
+}
+.main .home .HomeText p{
+    letter-spacing: 1px;
+    font-weight: 500;
+    word-spacing: .35em;
+}
+.main .home .HomeText a{
+    display: inline-block;
+    padding: 15px;
+    word-spacing: .35em;
+    margin-top: 30px;
+    margin-left: 25px;
+    transition: .4s ease;
+    text-decoration: none;
+    background-color: var(--Buttons);
+    border-radius: 30px;
+    box-shadow: 2px 3px 1px var(--Font-Color);
+    border: 2px solid var(--background);
+}
+.main .home .HomeText a:hover{
+    box-shadow: 7px 8px 0 var(--Buttons);
+    background-color: var(--Font-Color);
+    color: #252525;
+    font-weight: 700;
+    border: 2px solid var(--background);
+}
+
+
+.main .FeaturedBooks{
+    margin: 50px 0;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks{
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    gap: 20px;
+    padding: 18px 24px;
+    align-items: center;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks::-webkit-scrollbar {
+    display: none;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook{
+    flex: 0 0 300px;
+    scroll-snap-align: center;
+    transform: scale(0.94);
+    transition: 0.3s ease;
+    border-radius: 16px;
+    padding: 8px;
+    border: 2px solid var(--Buttons);
+    background-color: var(--Light-background);
+    background-image: linear-gradient(to right, var(--background) 1px, transparent 1px), linear-gradient(to bottom, var(--background) 1px, transparent 1px);
+    background-size: 8px 8px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook:hover{
+    transform: scale(1.01);
+    padding: 16px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook .ImgOfPhoto{
+    border-radius: 8px;
+    padding: 1px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook .ImgOfPhoto img{
+    width: 100%;
+    border-radius: 8px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook .booktotle{
+    padding: 10px 0 0 20px;
+    color: var(--HOVER);
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook p{
+    word-spacing: 0.30em;
+    font-weight: 500;
+    padding: 5px;
+}
+@media (max-width: 600px) {
+    .main{
+        padding: 5px;
+    }
+}
+
+@media (max-width: 500px) {
+    header{
+        width: 100%;
+        display: block;
+        text-align: center;
+        position: fixed;
+        padding: 7px;
+    }
+}
