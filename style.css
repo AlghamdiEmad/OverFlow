@@ -789,11 +789,19 @@ header.LibraryHeader p{
         font-size: 28px;
         margin-bottom: 4px;
     }
+    header nav{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 10px;
+    }
     header nav a{
-        margin: 0 10px;
+        margin: 0;
+        font-size: 12px;
+        white-space: nowrap;
     }
     .main .home{
-        padding-top: 90px;
+        padding-top: 115px;
     }
     .TheRectangle .Rectangle form .form-locked{
         gap: 8px;
