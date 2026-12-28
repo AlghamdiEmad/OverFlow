@@ -1,0 +1,839 @@
+@font-face {
+  font-family: 'font-family';
+  src: url('font-family.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+:root{
+    --Font-Color: whitesmoke;
+    --background: #252525;
+    --Light-background: #434343;
+    --HOVER: #c70000;
+    --Light-HOVER: #db0000d4;
+    --Buttons: #9c0000;
+    --White-Shadow: #a5a5a562;
+    --Font-Family: 'font-family';
+}
+::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+}
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--HOVER);
+    border-radius: 999px;
+}
+::selection{
+    color: var(--Light-background);
+    background-color: var(--Font-Color);
+}
+*{
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    color: var(--Font-Color);
+    font-family: var(--Font-Family);
+}
+body{
+    background-color: var(--background);
+    background-image: linear-gradient(to right, var(--Light-background) 1px, transparent 1px), linear-gradient(to bottom, var(--Light-background) 1px, transparent 1px);
+    background-size: 16px 16px;
+    overflow-x: hidden;
+}
+#Home, #featured, #Log-In, #About{
+    scroll-margin-top: 85px;
+}
+.special{
+    color: var(--HOVER);
+}
+.title{
+    text-align: center;
+    padding: 30px;
+    letter-spacing: 1px;
+    word-spacing: .30em;
+}
+header{
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 0 10px;
+    background-color: var(--background);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+}
+header h1{
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+header nav a{
+    text-decoration: none;
+    font-weight: 600;
+    padding: 2px 7px;
+    margin: 0 5px;
+    transition: .2s ease;
+}
+header nav a:hover, header.LibraryHeader nav a.LettSpes{
+    color: var(--HOVER);
+    text-decoration: underline;
+}
+.main{
+    padding: 50px;
+}
+.main .home{
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 60px;
+}
+.main .home .HomeText{
+    width: 70%;
+    letter-spacing: 1px;
+}
+.main .home .HomeText h1{
+    font-size: 40px;
+    word-spacing: .35em;
+}
+.main .home .HomeText p{
+    letter-spacing: 1px;
+    font-weight: 500;
+    word-spacing: .35em;
+}
+.main .home .HomeText a{
+    display: inline-block;
+    padding: 15px;
+    word-spacing: .35em;
+    margin-top: 30px;
+    margin-left: 25px;
+    transition: .4s ease;
+    text-decoration: none;
+    background-color: var(--Buttons);
+    border-radius: 30px;
+    box-shadow: 2px 3px 1px var(--Font-Color);
+    border: 2px solid var(--background);
+}
+.main .home .HomeText a:hover{
+    box-shadow: 7px 8px 0 var(--Buttons);
+    background-color: var(--Font-Color);
+    color: #252525;
+    font-weight: 700;
+    border: 2px solid var(--background);
+}
+
+
+.main .FeaturedBooks{
+    margin: 50px 0;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks{
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    gap: 20px;
+    padding: 18px 24px;
+    align-items: center;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks::-webkit-scrollbar {
+    display: none;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook{
+    flex: 0 0 300px;
+    scroll-snap-align: center;
+    transform: scale(0.94);
+    transition: 0.3s ease;
+    border-radius: 16px;
+    padding: 8px;
+    border: 2px solid var(--Buttons);
+    background-color: var(--Light-background);
+    background-image: linear-gradient(to right, var(--background) 1px, transparent 1px), linear-gradient(to bottom, var(--background) 1px, transparent 1px);
+    background-size: 8px 8px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook:hover{
+    transform: scale(1.01);
+    padding: 16px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook .ImgOfPhoto{
+    border-radius: 8px;
+    padding: 1px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook .ImgOfPhoto img{
+    width: 100%;
+    border-radius: 8px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook .booktotle{
+    padding: 10px 0 0 20px;
+    font-size: 26px;
+    letter-spacing: 2px;
+    color: var(--HOVER);
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook p{
+    word-spacing: 0.30em;
+    font-weight: 500;
+    padding: 5px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook a{
+    border-radius: 16px;
+    padding: 1px 20px;
+    transition: .3s ease;
+    border: 2px solid var(--Light-HOVER);
+    background-color: var(--background);
+    display: inline-block;
+    margin: 20px;
+}
+.main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook a:hover{
+    border: 2px solid var(--background);
+    background-color: var(--Light-HOVER);
+}
+.main .AuthCTA{
+    margin: 60px 0;
+    padding: 40px 24px;
+    border-radius: 16px;
+    border: 2px solid var(--Buttons);
+    background-color: var(--background);
+    text-align: center;
+    transition: .3s ease;
+}
+.main .AuthCTA:hover{
+    transform: scale(1.02);
+}
+.main .AuthCTA h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+}
+.main .AuthCTA p{
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    opacity: 0.9;
+}
+.main .AuthCTA a{
+    display: inline-block;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    padding: 13px 58px;
+    text-decoration: none;
+    background-color: var(--Buttons);
+    border-radius: 30px;
+    box-shadow: 2px 3px 1px var(--Font-Color);
+    border: 2px solid var(--background);
+    transition: .3s ease;
+}
+.main .AuthCTA a:hover{
+    background-color: var(--HOVER);
+    box-shadow: 6px 7px 0 var(--Font-Color);
+}
+
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 50px;
+    border-top: 2px solid var(--Buttons);
+    background-color: var(--background);
+}
+.footer .FooterBrand p,
+.footer .FooterCopy{
+    opacity: 0.75;
+    font-size: 14px;
+}
+.footer .FooterLinks{
+    display: flex;
+    gap: 18px;
+}
+.footer .FooterLinks a{
+    text-decoration: none;
+    transition: .2s ease;
+}
+.footer .FooterLinks a:hover{
+    color: var(--HOVER);
+    text-decoration: underline;
+}
+.footer .FooterCopy{
+    width: 100%;
+    text-align: center;
+    padding-top: 12px;
+    border-top: 1px solid var(--Light-background);
+}
+.TheRectangle{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.TheRectangle .Rectangle{
+    width: 90%;
+    min-height: 90%;
+    border-radius: 16px;
+    box-shadow: 0 0 30px var(--Light-HOVER);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background-color: var(--Light-background);
+    background-image: linear-gradient(to right, var(--background) 1px, transparent 1px), linear-gradient(to bottom, var(--background) 1px, transparent 1px);
+    background-size: 8px 8px;
+}
+.TheRectangle .Rectangle form{
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.TheRectangle .Rectangle form h1{
+    text-align: center;
+    letter-spacing: 1px;
+}
+.TheRectangle .Rectangle form .form-locked{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    opacity: 0.9;
+    filter: blur(3px);
+    pointer-events: none;
+    user-select: none;
+}
+.TheRectangle .Rectangle form .form-locked input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid var(--Buttons);
+    background-color: var(--background);
+    color: var(--Font-Color);
+}
+.TheRectangle .Rectangle form .form-locked button{
+    padding: 12px;
+    border-radius: 30px;
+    border: 2px solid var(--background);
+    background-color: var(--Buttons);
+    color: var(--Font-Color);
+    cursor: pointer;
+}
+.TheRectangle .Rectangle form .dev-notice{
+    margin-top: 16px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    opacity: 0.95;
+}
+.TheRectangle .Rectangle form .dev-notice a{
+    color: var(--HOVER);
+    text-decoration: underline;
+}
+
+
+
+
+.DisplayFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header.LibraryHeader{
+    padding: 7px 20px;
+}
+header.LibraryHeader img{
+    width: 35px;
+}
+header.LibraryHeader nav a.LettSpes{
+    word-spacing: 5px;
+}
+header.LibraryHeader p{
+    border-radius: 20px;
+    border: 1px solid var(--Font-Color);
+    background-color: var(--White-Shadow);
+    padding: 0 17px;
+    font-size: 11px;
+}
+.SearshBox{
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.SearshBox .box{
+    border-radius: 16px;
+    background-color: var(--background);
+    border: 2px solid var(--Buttons);
+    width: 90%;
+    padding: 10px;
+}
+.SearshBox .box .DisplayFlex form input.SearchInput {
+    background-color: var(--background);
+    margin: auto;
+    border-radius: 8px;
+    padding: 2px 6px;
+    letter-spacing: 1px;
+    border: 2px solid var(--Light-background);
+}
+.SearshBox .box .DisplayFlex form button{
+    border-radius: 6px;
+    border-style: none;
+    transition: .3s ease;
+    padding: 1px 8px;
+    border: 2px solid var(--Buttons);
+    margin: 0 3px;
+    background-color: var(--HOVER);
+}
+.SearshBox .box .DisplayFlex form button:hover{
+    background-color: var(--Buttons);
+    border: 2px solid var(--HOVER);
+}
+.SearshBox .box .DisplayFlex p{
+    font-size: 15px;
+    color: var(--Light-background);
+    font-weight: 600;
+    padding: 0 10px;
+    letter-spacing: 1px;
+}
+.SearshBox .box .DisplayFlex .Categories a{
+    font-size: 10px;
+    text-decoration: none;
+    margin: 0 2px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border: 1px solid var(--Light-background);
+    padding: 2px 7px;
+    border-radius: 16px;
+    transition: .3s ease;
+}
+.SearshBox .box .DisplayFlex .Categories a:hover{
+    border: 1px solid var(--Light-HOVER);
+}
+
+
+/*           كل محتويات و تعديلات قسم الـ Books بتكون هنا       */
+
+
+.Books{
+    width: 90%;
+    max-width: 1280px;
+    margin: 20px auto 60px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+.Books .book{
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    padding: 14px;
+    border: 2px solid var(--Buttons);
+    background-color: var(--Light-background);
+    background-image: linear-gradient(to right, var(--background) 1px, transparent 1px), linear-gradient(to bottom, var(--background) 1px, transparent 1px);
+    background-size: 8px 8px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.Books .book:hover{
+    transform: translateY(-4px);
+    border-color: var(--HOVER);
+}
+.Books .book .ImageOfBook{
+    background-color: var(--White-Shadow);
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 14px;
+}
+.Books .book .ImageOfBook img{
+    width: 130px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+}
+.Books .book .CategoriesOfBook{
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    opacity: 0.65;
+    margin-bottom: 4px;
+}
+.Books .book .TitleOfBook{
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+.Books .book .Description{
+    font-size: 13px;
+    line-height: 1.5;
+    opacity: 0.85;
+    flex: 1;
+    margin-bottom: 16px;
+}
+.Books .book .ReadBook{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--Buttons);
+    background-color: var(--background);
+    transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+.Books .book .ReadBook:hover{
+    background-color: var(--HOVER);
+    border-color: var(--HOVER);
+}
+.contact-modal{
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.contact-modal:target{
+    display: flex;
+}
+.contact-backdrop{
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.72);
+    backdrop-filter: blur(6px);
+}
+.contact-box{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 440px;
+    border-radius: 16px;
+    padding: 22px;
+    border: 2px solid var(--Buttons);
+    background-image: linear-gradient(to right, var(--Light-background) 1px, transparent 1px), linear-gradient(to bottom, var(--Light-background) 1px, transparent 1px);
+    background-size: 16px 16px;
+    overflow-x: hidden;
+    background-color: var(--background);
+    box-shadow: 0 0 28px var(--Light-HOVER);
+}
+.contact-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+.contact-head h2{
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+.contact-close{
+    text-decoration: none;
+    font-size: 24px;
+    line-height: 1;
+    padding: 2px 9px;
+    border-radius: 8px;
+    border: 1px solid var(--Buttons);
+    transition: background-color 0.2s ease;
+}
+.contact-close:hover{
+    background-color: var(--HOVER);
+}
+.contact-box form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact-box form label{
+    font-size: 13px;
+    opacity: 0.9;
+}
+.contact-box form input,
+.contact-box form textarea{
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 2px solid var(--Light-background);
+    background-color: var(--White-Shadow);
+    color: var(--Font-Color);
+    resize: vertical;
+    max-height: 220px;
+}
+.contact-box form input:focus,
+.contact-box form textarea:focus{
+    outline: none;
+    border-color: var(--HOVER);
+}
+.contact-box form button{
+    margin-top: 8px;
+    padding: 11px;
+    border-radius: 30px;
+    border: 2px solid var(--background);
+    background-color: var(--Buttons);
+    color: var(--Font-Color);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+.contact-box form button:hover{
+    background-color: var(--HOVER);
+}
+.contact-box form .rating-group{
+    border: none;
+    padding: 4px 0 0;
+    margin: 0;
+}
+.contact-box form .rating-group legend{
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 6px;
+}
+.rating-stars{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 6px;
+}
+.rating-stars input{
+    display: none;
+}
+.rating-stars label{
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    color: var(--Light-background);
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+.rating-stars label:hover,
+.rating-stars label:hover ~ label,
+.rating-stars input:checked ~ label{
+    color: var(--HOVER);
+    transform: scale(1.08);
+}
+@media (max-width: 500px) {
+    .contact-modal{
+        padding: 12px;
+    }
+    .contact-box{
+        padding: 16px;
+    }
+    .contact-head h2{
+        font-size: 18px;
+    }
+}
+@media (max-width: 1100px) {
+    .Books{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+@media (max-width: 820px) {
+    .Books{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 94%;
+        gap: 14px;
+    }
+}
+@media (max-width: 500px) {
+    .Books{
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+    }
+    .Books .book .ImageOfBook img{
+        width: 120px;
+        height: 175px;
+    }
+}
+
+/* ====== التابلت والشاشات المتوسطة ====== */
+@media (max-width: 900px) {
+    .main{
+        padding: 35px 25px;
+    }
+    .main .home .HomeText{
+        width: 90%;
+    }
+    .main .home .HomeText h1{
+        font-size: 34px;
+    }
+    .footer{
+        padding: 20px 25px;
+    }
+    .TheRectangle .Rectangle{
+        width: 94%;
+        min-height: 85dvh;
+        padding: 20px;
+    }
+    .SearshBox .box .DisplayFlex form input.SearchInput{
+        width: 400px;
+    }
+}
+@media (max-width: 750px) {
+    .SearshBox .box .DisplayFlex form input.SearchInput{
+        width: 270px;
+    }
+}
+/* ====== الجوالات ====== */
+@media (max-width: 600px) {
+    header nav a{
+        margin: 0 2px;
+        font-size: 14px;
+    }
+    header img{
+        display: none;
+    }
+    .main{
+        padding: 20px 12px;
+    }
+    .main .home{
+        min-height: 65vh;
+        text-align: center;
+    }
+    .main .home .HomeText{
+        width: 100%;
+    }
+    .main .home .HomeText h1{
+        font-size: 28px;
+    }
+    .main .home .HomeText a{
+        margin-left: 0;
+        padding: 12px 24px;
+    }
+    .title{
+        padding: 20px 10px;
+        font-size: 24px;
+    }
+    .main .FeaturedBooks .BookSamples .CardsOfBooks{
+        padding: 14px 10px;
+        gap: 14px;
+    }
+    .main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook{
+        flex: 0 0 260px;
+    }
+    .main .AuthCTA{
+        margin: 40px 0;
+        padding: 30px 16px;
+    }
+    .main .AuthCTA h2{
+        font-size: 24px;
+    }
+    .main .AuthCTA a{
+        padding: 12px 40px;
+    }
+    .footer{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 15px;
+    }
+    .footer .FooterLinks{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .TheRectangle{
+        height: auto;
+        min-height: 100dvh;
+        padding: 16px 0;
+    }
+    .TheRectangle .Rectangle{
+        width: 94%;
+        min-height: auto;
+        padding: 20px 14px;
+    }
+    .TheRectangle .Rectangle form h1{
+        font-size: 26px;
+    }
+    .TheRectangle .Rectangle form .dev-notice{
+        font-size: 14px;
+    }
+    .SearshBox{
+        height: 45vh;
+    }
+    .SearshBox .box .DisplayFlex{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .SearshBox .box .DisplayFlex form{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    .SearshBox .box .DisplayFlex form input.SearchInput{
+        width: 100%;
+        max-width: 270px;
+        margin: 0;
+    }
+}
+/* ====== الجوالات الصغيرة ====== */
+@media (max-width: 500px) {
+    header{
+        width: 100%;
+        display: block;
+        text-align: center;
+        position: fixed;
+        padding: 7px;
+    }
+    header h1{
+        font-size: 28px;
+        margin-bottom: 4px;
+    }
+    header nav a{
+        margin: 0 10px;
+    }
+    .main .home{
+        padding-top: 90px;
+    }
+    .TheRectangle .Rectangle form .form-locked{
+        gap: 8px;
+    }
+    .SearshBox{
+        height: 60vh;
+    }
+    header.LibraryHeader p{
+        padding: 0 17px;
+        width: fit-content;
+        display: inline-block;
+        margin: 7px;
+    }
+}
+/* ====== الشاشات الصغيرة جداً ====== */
+@media (max-width: 370px) {
+    header{
+        padding: 4px;
+    }
+    header h1{
+        font-size: 24px;
+    }
+    header nav a{
+        margin: 0 5px;
+        font-size: 13px;
+    }
+    .main .home{
+        margin-top: 20px;
+    }
+    .main .FeaturedBooks .BookSamples .CardsOfBooks .CardBook{
+        flex: 0 0 230px;
+    }
+    .TheRectangle .Rectangle{
+        width: 96%;
+        padding: 14px 10px;
+    }
+    .TheRectangle .Rectangle form h1{
+        font-size: 22px;
+    }
+    .TheRectangle .Rectangle form .dev-notice{
+        font-size: 13px;
+    }
+}

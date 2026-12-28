@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/icon.png">
+    <title>OverFlow Library</title>
+</head>
+<body>
+    <header>
+        <img src="image/icon.png" width="40px">
+        <h1><span class="special">O</span>ver<span class="special">F</span>low</h1>
+        <nav>
+            <a href="#contact-modal" class="LettSpes">Contact the developer</a>
+            <a href="#Log-In">Log In</a>
+            <a href="#featured">Featured</a>
+            <a href="#About">About</a>
+        </nav>
+    </header>
+    <section class="main">
+        <div class="home" id="Home">
+            <div class="HomeText">
+                <h1>Endless books that <span class="special">rewire</span> how you think.</h1>
+                <br>
+                <p>From tech fundamentals to novels — jump in and <span class="special">keep going</span>.</p>
+                <a href="LogIn.html">Explore the library →</a>
+            </div>
+        </div>
+        <div class="FeaturedBooks" id="featured">
+            <h1 class="title">Featured Categories</h1>
+            <div class="BookSamples">
+                <div class="CardsOfBooks">
+                    <div class="CardBook">
+                        <div class="ImgOfPhoto">
+                            <img src="image/Book(1).jpeg" alt="Book">
+                        </div>
+                        <h2 class="booktotle">REWIRE</h2>
+                        <p>A practical guide to breaking shallow habits, sharpening focus, and building deeper mental systems in a noisy world.</p>
+                        <a href="#">Take a look?</a>
+                    </div>
+                    <div class="CardBook">
+                        <div class="ImgOfPhoto">
+                            <img src="image/Book(2).jpeg" alt="Book">
+                        </div>
+                        <h2 class="booktotle">UNBOUND</h2>
+                        <p>A guide to breaking rigid mental models, connecting distant ideas, and building creative clarity without limits.</p>
+                        <a href="#">Take a look?</a>
+                    </div>
+                    <div class="CardBook">
+                        <div class="ImgOfPhoto">
+                            <img src="image/Book(3).jpeg" alt="Book">
+                        </div>
+                        <h2 class="booktotle">SILENT LOGIC</h2>
+                        <p>A framework for filtering out mental noise, decoding hidden patterns, and making sharp, composed decisions under pressure.</p>
+                        <a href="#">Take a look?</a>
+                    </div>
+                    <div class="CardBook">
+                        <div class="ImgOfPhoto">
+                            <img src="image/Book(1).jpeg" alt="Book">
+                        </div>
+                        <h2 class="booktotle">REWIRE</h2>
+                        <p>A practical guide to breaking shallow habits, sharpening focus, and building deeper mental systems in a noisy world.</p>
+                        <a href="#">Take a look?</a>
+                    </div>
+                    <div class="CardBook">
+                        <div class="ImgOfPhoto">
+                            <img src="image/Book(2).jpeg" alt="Book">
+                        </div>
+                        <h2 class="booktotle">UNBOUND</h2>
+                        <p>A guide to breaking rigid mental models, connecting distant ideas, and building creative clarity without limits.</p>
+                        <a href="#">Take a look?</a>
+                    </div>
+                    <div class="CardBook">
+                        <div class="ImgOfPhoto">
+                            <img src="image/Book(3).jpeg" alt="Book">
+                        </div>
+                        <h2 class="booktotle">SILENT LOGIC</h2>
+                        <p>A framework for filtering out mental noise, decoding hidden patterns, and making sharp, composed decisions under pressure.</p>
+                        <a href="#">Take a look?</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="AuthCTA" id="Log-In">
+            <h2>Unlock the Full Vault</h2>
+            <p>Sign in to open the rest of the catalog and the hidden drops waiting inside.</p>
+            <a href="LogIn.html">Sign In</a>
+        </div>
+    </section>
+    <section id="contact-modal" class="contact-modal" aria-labelledby="contact-title">
+        <a href="#" class="contact-backdrop" aria-label="Close modal"></a>
+        <div class="contact-box">
+            <div class="contact-head">
+                <h2 id="contact-title">Contact the developer</h2>
+                <a href="#" class="contact-close" aria-label="Close">×</a>
+            </div>
+            <form id="whatsapp-contact-form">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" name="name" type="text" required>
+                <label for="contact-msg">Message</label>
+                <textarea id="contact-msg" name="message" rows="4" required></textarea>
+                <fieldset class="rating-group">
+                    <legend>Rate my work (1 = Poor, 5 = Clean)</legend>
+                    <div class="rating-stars">
+                        <input type="radio" id="star-5" name="rating" value="5" required>
+                        <label for="star-5" title="5 - شغل نظيف">★</label>
+                        <input type="radio" id="star-4" name="rating" value="4">
+                        <label for="star-4" title="4">★</label>
+                        <input type="radio" id="star-3" name="rating" value="3">
+                        <label for="star-3" title="3">★</label>
+                        <input type="radio" id="star-2" name="rating" value="2">
+                        <label for="star-2" title="2">★</label>
+                        <input type="radio" id="star-1" name="rating" value="1">
+                        <label for="star-1" title="1 - شغل سيء">★</label>
+                    </div>
+                </fieldset>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+    <footer class="footer" id="About">
+        <div class="FooterBrand">
+            <h3>OverFlow</h3>
+            <p>Curated digital reads for sharp minds.</p>
+        </div>
+        <nav class="FooterLinks">
+            <a href="#Home">Home</a>
+            <a href="#featured">Featured</a>
+            <a href="LogIn.html">Sign In</a>
+        </nav>
+        <p class="FooterCopy">© 2026 OverFlow</p>
+    </footer>
+    <script>
+    const WHATSAPP_PHONE = "966508922074"; // حط رقمك بالصيغة الدولية بدون + أو أصفار بادية
+
+    document.getElementById("whatsapp-contact-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById("contact-name").value.trim();
+        const message = document.getElementById("contact-msg").value.trim();
+        const ratingInput = document.querySelector('input[name="rating"]:checked');
+        const rating = ratingInput ? Number(ratingInput.value) : 0;
+
+        const starsText = "★".repeat(rating) + "☆".repeat(5 - rating);
+        const text =
+            `مرحبا... أنا ${name}\n` +
+            `${message}\n` +
+            `التقييم: ${starsText} (${rating}/5)`;
+
+        const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
+        window.open(url, "_blank", "noopener,noreferrer");
+    });
+</script>
+</body>
+</html>
